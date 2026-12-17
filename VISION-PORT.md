@@ -4,8 +4,10 @@ Branch `feat/vision`, based on wez-engine `cc4de7a` ("compat: accept OpenAI reas
 
 ## Source
 
-qwengine (github.com/satellitedown/qwengine) pull request #1, "native Qwen4-VL vision",
-head `96beb1ae9ff8bf5994169333ba388eafddbcff44` on base `8123f93`. Apache-2.0, like this repo;
+qwengine (github.com/satellitedown/qwengine) pull request #1, "Add native CUDA Qwen4-VL vision
+encoder, 3D mRoPE, and OpenAI image_url support", by SSHdotCodes (github.com/SSHdotCodes), merged
+into qwengine on 2026-12-16; ported from its head `96beb1ae9ff8bf5994169333ba388eafddbcff44` on
+base `8123f93`. Apache-2.0, like this repo;
 `third_party/stb` (stb_image, MIT / public domain) comes with it and is listed in `NOTICE`.
 
 wez-engine and qwengine share an origin (wez's first commit `674cd9b`, "base: pickle-engine
